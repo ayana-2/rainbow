@@ -1,0 +1,116 @@
+body{
+    background-color: lightpink;
+}
+
+
+h1{
+    color: black;
+    text-align: center;
+    font-size: 40px;
+    font-style: inherit;
+    background-color: cornflowerblue;
+
+}
+.para{
+    color: brown;
+}
+.RainBow{
+    color: aqua;
+    text-align: center;
+    font-size: 50px;
+}
+.Violot{
+    color: white;
+    background-color: violet;
+    transition: 0.5s;
+}
+
+.Violot:hover{
+    transform: scale(1.2);
+}
+
+.Indigo{
+    color: white;
+    background-color: indigo;
+    transition: 1s;
+}
+
+.Indigo:hover{
+    transform: rotate(360deg);
+}
+
+.Blue{
+    color: white;
+    background-color: blue;
+    transition: 0.5s;
+}
+
+.Blue:hover{
+    transform: translateX(30px);
+    /* transform: translateX(-30px); */
+}
+
+.Green{
+    color: white;
+    background-color: green;
+    transition: 0.5s;
+}
+
+.Green:hover{
+    /* transform: translateY(-20px); */
+    transform: translateY(20px);
+
+}
+
+.Yellow{
+    color: white;
+    background-color: yellow;
+    transition: 0.5s;
+}
+
+.Yellow:hover{
+    /* transform: skew(-20deg); */
+    transform: skew(50deg);
+
+}
+
+.Orange{
+    color: white;
+    background-color: orange;
+    transition: 0.5s;
+}
+
+.Orange:hover{
+    background-color: darkorange;
+    color: black;
+}
+
+.Red{
+    color: white;
+    background-color: red;
+    transition: 0.5s;
+}
+
+.Red:hover{
+    transform: scale(1.1);
+    border-radius: 50%;
+    /* transition: 0.5s ease-in; */
+
+}
+
+
+.Violot,
+.Indigo,
+.Blue,
+.Green,
+.Yellow,
+.Orange,
+.Red{
+    width:300px;
+    height:50px;
+    margin:auto;
+    text-align:center;
+    border:2px solid black;
+    border-radius:10px;
+    line-height:50px;
+}

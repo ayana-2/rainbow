@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo</title>
+    <link rel="stylesheet" href="pseudo.css">
+</head>
+<body>
+    <h1>css day4</h1>
+    <h1>Pseudo classes,pueudo Elements & combinators</h1>
+    <section>
+        <h2>pseudo classes</h2>
+        <h3>Hover,Active,Link,Visited</h3>
+        <a href="https://www.google.com/">Visited Google</a><br><br>
+        <a href="#about">not visited</a><br><br>
+        <br><br>
+        <h3>Focus Example</h3>
+        <input type="text" placeholder="Enter your name">
+    </section>
+    <section>
+        <h2>Pseudo Elements</h2>
+        <p class="befor-example">This Paragraph uses ::befor</p>
+        <p class="after-example">This Paragraph uses ::after</p>
+        <p class="first-letter-example">This Paragraph uses ::first-letter pseudo elements</p>
+        <p class="first-line-example">This Paragraph uses ::firstline pseudo elements</p>
+
+    </section>
+    <section class="descendant">
+        <h2> Decenndant Selector (space)</h2>
+        <div>
+            <p>
+                This paragraph is inside the div
+            </p>
+            <article>
+                <p>
+                    This Paragraph is also inside the divthrough articles
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <section class="child">
+        <h2>Child Selector(>)</h2>
+        <p>Direct child paragraph</p>
+        <div>
+            <p>This paragraph is inside the div so child selector will not affect</p>
+        </div>
+    </section>
+    <section class="adjacent">
+         <h3>Heading</h3>
+        <h2>Adjacent sibiling selector (+)</h2>
+       
+        <p>This Paragraph comes immediately after h3</p>
+        <p>This Paragraph will not get style</p>
+    </section>
+    <section class="general">
+        <h2>General Sibiling selector (~)</h2>
+        <h3>Heading</h3>
+        <p>Paragraph1</p>
+        <p>Paragraph2</p>
+        <div>
+            <p>Paragraph inside the div</p>
+        </div>
+    </section>
+</body>
+</html>
